@@ -1,6 +1,8 @@
 # Insurance-Premium-Payout-KPI-Dashboard-
 A complete end-to-end power BI dashboard designed to analysis the performance of insurance policies by tracking premium payable, ROI, maturity value customer segments and sales agent performance. 
-📊 Insurance Premium & Payout KPI Dashboard – Power BI Project
+
+📊 **Insurance Premium & Payout KPI Dashboard – Power BI Project**
+
 📌 Project Overview
 
 This Power BI dashboard provides a comprehensive analysis of insurance policy performance.
@@ -130,8 +132,6 @@ Column Chart
 Combo Chart (Line + Bar)
 
 Donut Chart
-
-Tree Map
 
 KPI Cards
 
