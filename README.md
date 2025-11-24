@@ -1,116 +1,102 @@
-# Insurance-Premium-Payout-KPI-Dashboard- PowerBi
-A complete end-to-end power BI dashboard designed to analysis the performance of insurance policies by tracking premium payable, ROI, maturity value customer segments and sales agent performance. 
 
 📊 **Insurance Premium & Payout KPI Dashboard – Power BI Project**
 
-📌 Project Overview
+This project presents a complete Insurance Premium & Payout KPI Dashboard built using Power BI, designed to help insurance organizations analyze their premium trends, payouts, agent performance, and risk insights.
+It provides a comprehensive view of the insurance business by combining multiple KPIs, demographic breakdowns, and year-wise financial patterns.
 
-This Power BI dashboard provides a comprehensive analysis of insurance policy performance.
-It helps visualize premium inflow, payout obligations, maturity values, ROI trends, and sales agent performance to support business decision-making.
+🚀 Project Overview
 
-🎯 Objectives
+The dashboard enables users to explore insurance performance through:
 
-Track total premiums paid and payable
+- Policy-level premium distribution
 
-Analyze maturity value and investment performance
+- Total Premium Paid vs Total Premium Payable
 
-Evaluate year-wise ROI trends
+- Policy Type & Policy Name analysis
 
-Identify sales agent and regional performance
+- Sales Agent contribution analytics
 
-Understand customer segmentation by demographics
+- Regional Manager & Zonal Manager performance
 
-Provide management with actionable insights
+- State-wise premium contribution
 
-🧩 Key Features
-🔹 KPI Cards
+- Occupation-wise customer premium trends
 
-Total Premium Paid
+- Year-wise premium, coverage amount & ROI patterns
 
-Total Premium Payable
+- Maturity amount calculations
 
-Total Annual Premium
+- Interactive slicers for multi-level filtering
 
-Total Maturity Amount
+This dashboard supports data-driven decision-making by providing a complete 360° view of insurance premium flows.
 
-Average Annualized ROI (%)
+📈 Key Features
 
-Total Number of Policies
+✔ KPI Summary Cards
 
-🔹 Premium & Payout Analysis
+- Total Premium Amount
 
-Premium Paid vs Premium Payable
+- Total Annual Premium
 
-Premium Trend Year-wise
+- Total Premium Paid
 
-Premium Breakdown by:
+- Total Premium Payable
 
-State
+- No. of Policies
 
-Gender
+- Underwriting Expenses
 
-Occupation
+- % Premium Payable
 
-Policy Type
+✔ Visual Insights
 
-Sales Agent
+- Pie charts for Policy Type & Policy Name
 
-Region Manager
+- Tree Map of Sales Agent performance
 
-🔹 Maturity & ROI Insights
+- Bar charts for Occupation & State-wise premium
 
-Maturity Amount vs Total Premium
+- Line & Combo charts for Year-wise:
 
-Investment Value vs Maturity Value
+- Total Premium
 
-ROI (%) trend across years
+- Maturity Amount
 
-🔹 Sales & Agent Performance
+- Sum Assured / Coverage Amount
 
-Sales Agent contribution
+- Annualized ROI (%)
 
-Regional Manager performance
+✔ Filters & Parameters
 
-Tree Map of premium distribution
+- Policy Type
 
-🔹 Dashboard Interactivity
+- Policy Name
 
-Slicers for:
+- Sales Agent
 
-Policy Holder
+- Regional Manager
 
-Policy Type
+- Zonal Manager
 
-Gender
+- Occupation
 
-State
+- State
 
-Occupation
+- Tenure Date
 
-Sales Agent
+- Visual Parameter Selection (dynamic measure switching)
 
-Region Manager
+🛠 Tools & Technologies
 
-Tenure Date Range
-
-🛠️ Technical Implementation
-✔️ Data Cleaning (Power Query)
-
-Removed duplicates
-
-Standardized date formats
-
-Created calculated columns (Tenure, Age, ROI category)
-
-✔️ Data Modeling
-
-Star schema design with:
-
-Fact Table: Insurance Policy Records
-
-Dimension Tables: Customer, Agent, Region, Policy Type
+Tool	                              Purpose
+Power BI	                 Dashboard design, data modelling, DAX
+DAX                      	KPI calculations, ROI logic, dynamic measures
+Power Query              	Data cleaning & transformation
+Excel	                    Data source
+Power BI                  Slicers	Interactive filtering
 
 ✔️ DAX Measures Used
+
 Total Premium Paid = SUM('Insurance'[Premium Paid])
 
 Total Premium Payable = SUM('Insurance'[Premium Payable])
@@ -123,54 +109,21 @@ Average ROI % = AVERAGE('Insurance'[ROI %])
 
 Total Policies = DISTINCTCOUNT('Insurance'[Policy Number])
 
-📉 Visuals Used
+🧮 Core DAX Measures Used
 
-Bar Chart
+- Total Premium Paid
 
-Column Chart
+- Total Premium Payable
 
-Combo Chart (Line + Bar)
+- Average Annualized ROI (%)
 
-Donut Chart
+- Maturity Amount
 
-KPI Cards
+- % Premium Payable
 
-Slicers
+- Dynamic KPI switching using SELECTEDVALUE()
 
-📎 Pages Included
-🔸 Page 1 – Insurance Overview
-
-KPI cards, premium distribution, agent comparison, customer demographics.
-
-🔸 Page 2 – Investment value VS Maturity value 
-
-Premium vs maturity, investment performance, ROI trends.
-
-🔸 Page 3 - Annual Permium Vs Protection value 
-
-annual permium vs coverage amount ROI Trends.
-
- 🔸 Page 4 - Permium Analysis 
-
- Permium paid ,maturity amount,sales agent,payable amount.
-
- 🔸 Page 5 - Sales Hierarchy performance
-
- Regional Manager ,Sales Manager,Sales Agent
-
-📈 Outcome
-
-This dashboard helps insurance companies:
-
-Monitor revenue performance
-
-Track profitability (ROI)
-
-Identify policy and demographic trends
-
-Evaluate sales team performance
-
-Make data-driven decisions
+🖼 Dashboard Preview:
 
 <img width="896" height="501" alt="image" src="https://github.com/user-attachments/assets/7ee14ecc-3d54-44fb-a7bc-053f23e77b6d" />
 <img width="894" height="501" alt="image" src="https://github.com/user-attachments/assets/7d08b520-6e57-4dfb-bd06-231c0c56cfd9" />
@@ -181,5 +134,28 @@ Make data-driven decisions
 
 This visual represents the Premium & Payout KPI Dashboard built in Power BI.
 It includes KPI cards, premium breakdowns, maturity analysis, premium analysis , and sales hierarchy performance using interactive slicers.
+
+🎯 Goal of the Dashboard
+
+To support insurance analysts and decision-makers with:
+
+- Premium growth tracking
+
+- Agent performance optimization
+
+- Product-wise revenue analysis
+
+- Year-wise financial projections
+
+- Customer demographic understanding
+
+- ROI & maturity forecasting
+
+  This project helped me explore premium trends, policy behavior, and ROI patterns using Power BI.  
+
+  📬 Feedback & Suggestions
+If you have any feedback or suggestions, feel free to reach out. Thanks for viewing this project! 
+
+  
 
 
