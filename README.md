@@ -1,5 +1,5 @@
 
-📊 **Insurance Premium & Payout KPI Dashboard – Power BI Project**
+📊 **Insurance Premium & Payout KPI Dashboard  Power BI Project**
 
 This project presents a complete Insurance Premium & Payout KPI Dashboard built using Power BI, designed to help insurance organizations analyze their premium trends, payouts, agent performance, and risk insights.
 It provides a comprehensive view of the insurance business by combining multiple KPIs, demographic breakdowns, and year-wise financial patterns.
